@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Mirror privacy policy</title>
+<style>body{max-width:680px;margin:40px auto;padding:0 20px;font:17px/1.6 system-ui,sans-serif;color:#1f2937}</style>
+</head>
+<body>
+<h1>Magic Mirror privacy policy</h1>
+<p>Last updated: December 23, 2026</p>
+<p>Magic Mirror is a private calendar display used by one household.</p>
+<h2>What it accesses</h2>
+<p>With the account owner's permission, it reads, creates, changes and deletes events in the household's Google calendars.</p>
+<h2>How the data is used</h2>
+<p>Event details are used to show the calendar, make changes a household member asks for, and run reminders. An event's title may appear in a reminder sent to the household's own phones through their home automation system and phone notification services.</p>
+<h2>Where it is stored</h2>
+<p>Calendar data and the Google sign-in token are kept on the household's own device.</p>
+<h2>Sharing</h2>
+<p>Google user data is not sold, used for advertising, or shared with anyone else, apart from the reminders described above.</p>
+<h2>Removing access</h2>
+<p>The account owner can disconnect Google from the display's setup page, or remove access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h2>Contact</h2>
+<p>Use the support email shown on the app's Google sign-in screen.</p>
+<p><a href="index.html">Home</a></p>
+</body>
+</html>
